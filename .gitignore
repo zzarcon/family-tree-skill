@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+# A family tree never belongs in this repository
+/tree.json
+/tree.html
+/tree-share.html
+/documents/
+/reports/
+/letters/

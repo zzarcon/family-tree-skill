@@ -1,0 +1,33 @@
+{
+  "meta": {"title": "The Vale and Finch families (invented)", "share_title": "The Vale and Finch families"},
+  "people": [
+    {"id": "me", "father": "daniel", "mother": "ruth", "born": {"date": "1994", "place": "Port Ellery"}},
+    {"id": "leo", "name": "Leo Vale Finch", "father": "daniel", "mother": "ruth", "status": "family", "living": true},
+    {"id": "daniel", "name": "Daniel Vale", "sex": "m", "father": "arthur", "mother": "edith", "status": "family", "living": true, "born": {"date": "1961", "place": "Port Ellery"}},
+    {"id": "ruth", "name": "Ruth Finch", "sex": "f", "father": "samuel", "mother": "clara", "status": "family", "living": true, "born": {"date": "1964", "place": "Marrow Hill"}},
+    {"id": "arthur", "name": "Arthur Vale", "sex": "m", "father": "josiah", "mother": "hester", "status": "proven", "born": {"date": "1929-04-02", "place": "Port Ellery"}, "died": {"date": "2003", "place": "Port Ellery"},
+     "note": "Ran the harbour ferry for thirty years.",
+     "evidence": [{"text": "Birth record. Son of Josiah Vale, boatbuilder, and Hester Crane.", "source": "Port Ellery registry, births 1929, no. 12 (invented)"}, {"text": "Was always called Captain, and never was one.", "told_by": "Daniel", "date": "2026-12-29"}]},
+    {"id": "winifred", "name": "Winifred Vale", "sex": "f", "sibling_of": "arthur", "status": "family", "born": {"date": "1932"}, "died": {"date": "1999"}},
+    {"id": "edith", "name": "Edith Moss", "sex": "f", "status": "family", "living": true, "born": {"date": "1935"}, "evidence": [{"text": "Remembers the ferry and all the names of the crew.", "told_by": "Edith", "date": "2026-12-29"}]},
+    {"id": "samuel", "name": "Samuel Finch", "sex": "m", "father": "abel", "mother": "abelwife", "status": "family", "born": {"date": "c. 1930", "place": "Marrow Hill"}, "died": {"date": "1988"}},
+    {"id": "clara", "name": "Clara Dunn", "sex": "f", "status": "family", "born": {"date": "1936"}, "died": {"date": "2011"}},
+    {"id": "josiah", "name": "Josiah Vale", "sex": "m", "father": "tobias", "mother": "tobiaswife", "status": "proven", "born": {"date": "1897", "place": "Port Ellery"}, "died": {"date": "1971"},
+     "evidence": [{"text": "Named as father, aged 32, boatbuilder.", "source": "Port Ellery registry, births 1929, no. 12 (invented)"}]},
+    {"id": "hester", "name": "Hester Crane", "sex": "f", "status": "proven", "born": {"date": "1901", "place": "Saltby"},
+     "evidence": [{"text": "Named as mother, native of Saltby.", "source": "Port Ellery registry, births 1929, no. 12 (invented)"}]},
+    {"id": "abel", "name": "Abel Finch", "sex": "m", "status": "maybe", "probability": 70, "born": {"date": "1899", "place": "Marrow Hill"},
+     "for": ["The only Finch household in the 1921 census of Marrow Hill", "Samuel's second name was Abel, says Ruth"],
+     "against": ["No paper names Samuel's parents yet"], "settle": "Samuel's birth record, Marrow Hill, about 1930",
+     "evidence": [{"text": "Head of household, aged 22, stonemason.", "source": "Census of 1921, Marrow Hill (invented)"}]},
+    {"id": "abelwife", "name": "?", "sex": "f", "status": "implied"},
+    {"id": "tobias", "name": "Tobias Vale", "sex": "m", "status": "maybe", "probability": 45, "for": ["Boatbuilder in the same street in 1890"], "against": ["Two men had this name in the town"], "settle": "Josiah's marriage record, about 1925",
+     "evidence": [{"text": "Boatbuilder, Quay Street 9.", "source": "Trade directory of 1890 (invented)"}]},
+    {"id": "tobiaswife", "name": "?", "sex": "f", "status": "implied"}
+  ],
+  "leads": [{"name": "Mercy Vale", "near": "tobias", "grade": 2, "why": "Witness at a wedding in Quay Street in 1893. Perhaps a sister of Tobias.", "source": "Port Ellery registry, marriages 1893 (invented)", "next": "Read her own marriage record", "state": "open"}],
+  "places": [{"name": "Saltby", "country": "Nowhere", "why": "Hester was born there", "look_for": "Baptisms around 1901", "state": "Not searched yet"}],
+  "questions": [{"for": "Edith", "text": "What were your parents called, and where did they come from?", "why": "Nothing is known above Edith, and she remembers everything"}],
+  "searches": [{"date": "2026-12-29", "where": "Harbour Gazette, archive", "query": "\"Tobias Vale\"", "result": "empty", "control": "\"Quay Street\": 214 results", "note": "Read 1885 to 1900"}],
+  "next": [{"title": "Call Edith this week", "priority": 1, "who": "user", "why": "She is the oldest living relative", "state": "open"}, {"title": "Request Samuel's birth record", "priority": 1, "who": "user", "why": "It would prove or rule out Abel", "state": "open"}]
+}
